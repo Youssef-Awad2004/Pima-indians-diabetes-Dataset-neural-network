@@ -1,0 +1,29 @@
+=============================================================
+PIMA INDIANS DIABETES -- NEURAL NETWORK RESULTS
+=============================================================
+
+Dataset
+-------
+  Samples    : 768
+  Features   : 8
+  Class dist : No Diabetes=500  Diabetes=268
+
+Model Architecture
+------------------
+  Input(8) -> Dense(16, ReLU) -> Dropout(0.3) -> Dense(8, ReLU) -> Dense(1, Sigmoid)
+
+Test-Set Performance
+--------------------
+  Accuracy  : 75.32%
+  Precision : 0.6667
+  Recall    : 0.5926
+  F1-Score  : 0.6275
+  ROC-AUC   : 0.8226
+
+Confusion Matrix
+----------------
+  TN=84  FP=16
+  FN=22  TP=32
+
+Epochs trained : 47
+=============================================================

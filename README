@@ -1,0 +1,63 @@
+Author: Youssef Ahmed Mohamed Awad
+ID: 1210168
+
+
+
+# Pima Indians Diabetes Prediction
+
+## 1. Problem Definition
+The goal of this project is to develop a robust predictive model to identify the presence of diabetes in patients based on specific clinical measurements. Using the **Pima Indians Diabetes Database**, the model leverages eight physiological and demographic features to perform binary classification.
+
+### Features
+* **Physiological:** Glucose, Blood Pressure, Skin Thickness, Insulin, BMI.
+* **Demographic/History:** Age, Pregnancies, Diabetes Pedigree Function.
+* **Target:** Outcome (0: Non-Diabetic, 1: Diabetic).
+
+---
+
+## 2. Methodology
+The development process follows an iterative Machine Learning pipeline:
+
+1.  **Exploratory Data Analysis (EDA):** Statistical profiling and correlation analysis to understand feature distributions.
+2.  **Data Preprocessing:** Feature scaling, handling of missing values, and dataset partitioning.
+3.  **Model Compilation:** Designing a Multi-Layer Perceptron (MLP) architecture with Dropout layers to prevent overfitting.
+4.  **Training & Testing:** Iterative optimization using backpropagation over 47 epochs.
+5.  **Validation & Enhancement:** Continuous evaluation of metrics to trigger hyperparameter tuning.
+6.  **Documentation:** Final logging of performance metrics, confusion matrices, and training curves.
+
+
+
+---
+
+## 3. Results & Evaluation
+
+The model was evaluated on a held-out test set to ensure generalizability.
+
+### Model Architecture
+| Layer | Type | Configuration | Activation |
+| :--- | :--- | :--- | :--- |
+| **Input** | Feature Vector | 8 Inputs | — |
+| **Hidden 1** | Dense | 16 Units | ReLU |
+| **Regularization** | Dropout | Rate = 0.3 | — |
+| **Hidden 2** | Dense | 8 Units | ReLU |
+| **Output** | Dense | 1 Unit | Sigmoid |
+
+### Performance Metrics
+| Metric | Score |
+| :--- | :--- |
+| **Accuracy** | **75.32%** |
+| **ROC-AUC** | **0.8226** |
+| **Precision** | 0.6667 |
+| **Recall** | 0.5926 |
+| **F1-Score** | 0.6275 |
+
+### Confusion Matrix
+The following matrix highlights the model's classification accuracy:
+
+| | Predicted: No | Predicted: Yes |
+| :--- | :---: | :---: |
+| **Actual: No** | 84 (TN) | 16 (FP) |
+| **Actual: Yes** | 22 (FN) | 32 (TP) |
+
+
+---
